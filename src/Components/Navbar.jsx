@@ -74,9 +74,7 @@ function App() {
       <AppBar position="static" className="header">
         <Toolbar className="toolbar">
 
-          <Typography className="logo">
-            ✚ Med<span>Care</span>
-          </Typography>
+          <Typography className="logo"><Box component="img" src="/medicare-icon.svg" alt="" sx={{ width: 30, height: 30, verticalAlign: "middle", mr: 1 }} />Med<span>Care</span></Typography>
 
           <Stack direction="row" spacing={3} className="navigation">
             <Link href="/">Home</Link>

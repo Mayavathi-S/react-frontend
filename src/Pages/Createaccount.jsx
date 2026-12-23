@@ -44,7 +44,7 @@ function Createaccount() {
           }}
         >
           <Stack direction="row" alignItems="center" spacing={1}>
-            <LocalHospitalIcon sx={{ color: "#087cae" }} />
+            <Box component="img" src="/medicare-icon.svg" alt="" sx={{ width: 30, height: 30 }} />
             <Typography variant="h5" sx={{ color: "#087cae", fontWeight: "bold" }}>
               Med
               <Box component="span" sx={{ color: "#16b9a5" }}>

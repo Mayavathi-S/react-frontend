@@ -67,7 +67,7 @@ function Appointment() {
       <AppBar position="sticky" color="inherit" elevation={1}>
         <Toolbar sx={{ maxWidth: 1200, width: "100%", mx: "auto", px: { xs: 2, md: 4 }, gap: 2, flexWrap: "wrap", py: 1 }}>
           <Stack direction="row" alignItems="center" spacing={1} sx={{ flexGrow: 1, color: "#087cae" }}>
-            <LocalHospitalOutlinedIcon />
+            <Box component="img" src="/medicare-icon.svg" alt="" sx={{ width: 30, height: 30 }} />
             <Typography variant="h6" fontWeight={800}>
               Med<Box component="span" sx={{ color: "#16b9a5" }}>Care</Box>
             </Typography>

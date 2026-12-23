@@ -55,11 +55,11 @@ export default function Homepage() {
       <AppBar position="sticky" color="inherit" elevation={1} sx={{ borderBottom: "1px solid #edf1f3" }}>
         <Toolbar sx={{ maxWidth: 1200, width: "100%", mx: "auto", px: { xs: 2, md: 4 }, gap: 2, flexWrap: { xs: "wrap", md: "nowrap" }, py: 1 }}>
           <Stack direction="row" alignItems="center" spacing={1} sx={{ flexGrow: 1, color: "#0a7aa8" }}>
-            <LocalHospitalOutlinedIcon />
+            <Box component="img" src="/medicare-icon.svg" alt="" sx={{ width: 30, height: 30 }} />
             <Typography variant="h6" fontWeight={800}>MediCare</Typography>
           </Stack>
           <Stack component="nav" direction="row" spacing={2.5} sx={{ display: { xs: "none", md: "flex" } }}>
-            {[["Home", "/"], ["About Us", "/about"], ["Services", "#services"], ["Doctors", "#doctors"], ["Appointment", appointmentHref], ["Contact", "#contact"]].map(([label, href]) => (
+            {[["Home", "/"], ["About Us", "/about"], ["Services", "/services"], ["Doctors", "#doctors"], ["Appointment", appointmentHref], ["Contact", "#contact"]].map(([label, href]) => (
               <Link key={label} href={href} underline="none" color="text.primary" variant="body2" sx={{ "&:hover": { color: "#0a7aa8" } }}>{label}</Link>
             ))}
           </Stack>
@@ -86,14 +86,14 @@ export default function Homepage() {
       <Container maxWidth="lg" sx={{ py: 3 }}>
         <Grid container spacing={2.5}>
           {[
-            ["🚑", "24/7 Emergency", "Emergency medical support anytime."],
-            ["👨‍⚕️", "Expert Doctors", "Experienced and qualified specialists."],
-            ["🏥", "Modern Facilities", "Advanced medical equipment and care."],
+            [<EmergencyOutlinedIcon />, "24/7 Emergency", "Emergency medical support anytime."],
+            [<MedicalServicesOutlinedIcon />, "Expert Doctors", "Experienced and qualified specialists."],
+            [<LocalHospitalOutlinedIcon />, "Modern Facilities", "Advanced medical equipment and care."],
           ].map(([icon, title, description]) => (
             <Grid item xs={12} md={4} key={title}>
               <Card elevation={2} sx={{ height: "100%", textAlign: "center", borderRadius: 2 }}>
                 <CardContent sx={{ p: 3 }}>
-                  <Typography fontSize={28} aria-hidden="true">{icon}</Typography>
+                  <Box sx={{ color: "#0a7aa8", display: "flex", justifyContent: "center" }} aria-hidden="true">{icon}</Box>
                   <Typography fontWeight={750} color="#1a3f5a" sx={{ mt: 1 }}>{title}</Typography>
                   <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>{description}</Typography>
                 </CardContent>
@@ -130,7 +130,6 @@ export default function Homepage() {
             </Grid>
             <Grid item xs={12} md={6}>
               <Typography variant="h4" component="h2" fontWeight={750} color="#1a3f5a">About MediCare Hospital</Typography>
-              <Typography color="text.secondary" lineHeight={1.8} sx={{ mt: 2 }}>MediCare Hospital is committed to delivering reliable and quality healthcare services. Our hospital combines skilled medical professionals, modern facilities and patient-focused care.</Typography>
               <Typography color="text.secondary" lineHeight={1.8} sx={{ mt: 1 }}>Our mission is to make healthcare accessible, safe and comfortable for every patient.</Typography>
               <Button href="/about" variant="contained" sx={{ mt: 2, bgcolor: "#0a7aa8", textTransform: "none" }}>Learn More</Button>
             </Grid>
@@ -159,7 +158,6 @@ export default function Homepage() {
 
       <Box component="section" sx={{ bgcolor: "#0a7aa8", color: "white", textAlign: "center", py: 6, px: 2 }}>
         <Typography variant="h4" component="h2" fontWeight={750}>Need Medical Assistance?</Typography>
-        <Typography sx={{ mt: 1.5, mb: 3 }}>Schedule your appointment with our expert doctors today.</Typography>
         <Button href={appointmentHref} variant="contained" sx={{ bgcolor: "white", color: "#0a7aa8", px: 3, py: 1.2, textTransform: "none", fontWeight: 700, "&:hover": { bgcolor: "#edf6f8" } }}>Book Your Appointment</Button>
       </Box>
 
@@ -173,7 +171,7 @@ export default function Homepage() {
             <Grid item xs={12} sm={6} md={4}>
               <Typography fontWeight={700} sx={{ mb: 1 }}>Quick Links</Typography>
               <Stack spacing={0.7}>
-                {[["Home", "/"], ["About Us", "/about"], ["Services", "#services"], ["Doctors", "#doctors"], ["Appointments", appointmentHref]].map(([label, href]) => <Link key={label} href={href} color="#b8cdd8" underline="hover">{label}</Link>)}
+                {[["Home", "/"], ["About Us", "/about"], ["Services", "/services"], ["Doctors", "#doctors"], ["Appointments", appointmentHref]].map(([label, href]) => <Link key={label} href={href} color="#b8cdd8" underline="hover">{label}</Link>)}
               </Stack>
             </Grid>
             <Grid item xs={12} sm={6} md={4}>

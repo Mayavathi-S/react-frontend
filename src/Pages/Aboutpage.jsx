@@ -69,7 +69,7 @@ export default function Aboutpage() {
       <AppBar position="sticky" color="inherit" elevation={1} sx={{ borderBottom: "1px solid #edf1f3" }}>
         <Toolbar sx={{ maxWidth: 1200, width: "100%", mx: "auto", px: { xs: 2, md: 4 }, gap: 2, flexWrap: { xs: "wrap", md: "nowrap" }, py: 1 }}>
           <Stack direction="row" alignItems="center" spacing={1} sx={{ flexGrow: 1, color: "#087fa5" }}>
-            <LocalHospitalOutlinedIcon />
+            <Box component="img" src="/medicare-icon.svg" alt="" sx={{ width: 30, height: 30 }} />
             <Typography variant="h6" fontWeight={800}>MediCare</Typography>
           </Stack>
           <Stack component="nav" direction="row" spacing={2.5} sx={{ display: { xs: "none", md: "flex" } }}>
